@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://sinchon-karaoke-note.mapo-shirts-insider.xyz/sitemap.xml
 Sitemap: https://sinchon-karaoke-note.mapo-shirts-insider.xyz/sitemap-pages.xml
-
